@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+message: "Chào mừng đến với Patient Service từ Config Server"
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/patient_db
+    username: postgres
+    password: "04122001"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+#app:
+#  welcome: "Chào mừng tới BV RikkeiAcademy"
+
+
+app:
+  welcome: "Chào mừng tới BV RikkeiEducation"

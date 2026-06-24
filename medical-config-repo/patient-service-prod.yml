@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/patient_db
+    username: postgres
+    password: "04122001"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+

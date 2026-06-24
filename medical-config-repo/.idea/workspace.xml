@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e44e7546-9c42-430c-923d-b04787083e87" name="Changes" comment="">
+      <change afterPath="$USER_HOME$/AppData/Local/JetBrains/IntelliJIdea2025.2/projects/patient-service.e059f635/cache-state.xml" afterDir="false" />
+      <change afterPath="$APPLICATION_CONFIG_DIR$/consoles/db/30183f71-c026-47ea-8493-4cd580d3de95/console.sql" afterDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/.gitattributes" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/.gitignore" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/build.gradle" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/gradlew" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/gradlew.bat" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/settings.gradle" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/PatientServiceApplication.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/controller/PatientController.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/dto/PatientRequest.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/dto/PatientResponse.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/entity/Patient.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/repository/PatientRepository.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/service/PatientService.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/java/ra/edu/service/impl/PatientServiceImpl.java" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$USER_HOME$/LTJAVA/patient-service/src/test/java/ra/edu/PatientServiceApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/medical-config-repo" value="3Fa1of0xtcbwzg4wrks6nasKWeZ" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3Fa1of0xtcbwzg4wrks6nasKWeZ" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/medical-config-repo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="medical-config-repo" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="medical-config-repo" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e44e7546-9c42-430c-923d-b04787083e87" name="Changes" comment="" />
+      <created>1782298542868</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782298542868</updated>
+      <workItem from="1782298544192" duration="373000" />
+      <workItem from="1782299017319" duration="98000" />
+      <workItem from="1782299137524" duration="433000" />
+      <workItem from="1782303387540" duration="35000" />
+      <workItem from="1782303508394" duration="13000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
